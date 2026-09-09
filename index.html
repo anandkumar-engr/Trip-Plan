@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderly — Travel Smarter, Wander Further</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER / NAV ===== -->
+    <header class="site-header">
+        <div class="wrap nav">
+            <a href="#top" class="logo">Wander<span>ly</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">Why Us</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#itinerary">Sample Trip</a></li>
+                    <li><a href="#planner">Trip Planner</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+                <a href="#book" class="btn btn-primary">Plan a trip</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- ===== HERO ===== -->
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Small-group trips · Big open world</p>
+                    <h1>Go further than<br>your bucket list.</h1>
+                    <p class="lead">
+                        Wanderly plans the routes, books the stays, and finds the food worth
+                        flying for — so all you have to do is show up with a passport.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#book" class="btn btn-primary">Plan a trip</a>
+                        <a href="#destinations" class="btn btn-ghost">Browse destinations</a>
+                    </div>
+                    <p class="hero-stat">
+                        <strong id="travelerCount">4,215</strong> travelers explored with us this year
+                    </p>
+                </div>
+
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="postcard">
+                        <div class="postcard-bar">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                            <span class="postcard-title">boarding-pass.txt</span>
+                        </div>
+                        <pre class="postcard-body"><code>FROM   DEL
+TO     <span id="destTyped">?</span><span class="cursor">&nbsp;</span>
+GATE   14B
+SEAT   window, always</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT / WHY US ===== -->
+        <section id="about" class="section">
+            <div class="wrap">
+                <h2>Everything a good trip needs</h2>
+                <p class="section-sub">Three things, in every itinerary we build, no matter the destination.</p>
+
+                <div class="card-row">
+                    <article class="card">
+                        <div class="card-icon">🧭</div>
+                        <h3>Route</h3>
+                        <p>A day-by-day plan that actually makes geographic sense — no crisscrossing a city twice.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon">🏡</div>
+                        <h3>Stay</h3>
+                        <p>Hand-checked hotels and guesthouses in neighborhoods you'll actually want to walk around.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon">🍜</div>
+                        <h3>Taste</h3>
+                        <p>Local food picks from people who live there — not just the top result on a review site.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== DESTINATIONS ===== -->
+        <section id="destinations" class="section section-alt">
+            <div class="wrap two-col">
+                <div>
+                    <h2>Where to next</h2>
+                    <p class="section-sub">Five regions our travelers keep going back to, and what they're known for.</p>
+                    <ol class="curriculum-list">
+                        <li><strong>Kyoto, Japan</strong> — temples, tea houses, quiet mornings</li>
+                        <li><strong>Lisbon, Portugal</strong> — pastel streets, custard tarts, tram rides</li>
+                        <li><strong>Cusco, Peru</strong> — Andean peaks and the road to Machu Picchu</li>
+                        <li><strong>Marrakech, Morocco</strong> — souks, riads, desert edges</li>
+                        <li><strong>Reykjavik, Iceland</strong> — glaciers, hot springs, endless light</li>
+                    </ol>
+                </div>
+                <div>
+                    <h2>Who Wanderly is for</h2>
+                    <p class="section-sub">No travel experience needed — just a free weekend and a passport.</p>
+                    <ul class="tick-list">
+                        <li>First-time solo travelers who want a safety net</li>
+                        <li>Friends planning a trip nobody has time to research</li>
+                        <li>Anyone who wants the photos <em>and</em> the memory</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SAMPLE ITINERARY ===== -->
+        <section id="itinerary" class="section">
+            <div class="wrap">
+                <h2>Sample itinerary</h2>
+                <p class="section-sub">A preview of our 5-day Kyoto route — the pace is the same across every trip.</p>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Day</th>
+                                <th>Time</th>
+                                <th>Plan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Day 1</td>
+                                <td>Morning – Evening</td>
+                                <td>Arrival, check-in, Gion district walk</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="2">Day 2</td>
+                                <td>Morning</td>
+                                <td>Fushimi Inari torii gates before the crowds</td>
+                            </tr>
+                            <tr>
+                                <td>Afternoon</td>
+                                <td>Tea ceremony + free time in Higashiyama</td>
+                            </tr>
+                            <tr>
+                                <td colspan="3" class="table-note">Days 3–5 flex around weather and how tired everyone is</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TRIP PLANNER DEMO ===== -->
+        <section id="planner" class="section section-dark">
+            <div class="wrap demo-grid">
+                <div>
+                    <h2>Try the trip planner</h2>
+                    <p class="section-sub section-sub-dark">
+                        Pick a mood, get a destination pulled from our shortlist —
+                        no reload, just JavaScript picking a place to dream about.
+                    </p>
+                    <div class="demo-actions">
+                        <button id="rollDestBtn" class="btn btn-primary" type="button">Surprise me ✈️</button>
+                        <button id="themeToggle2" class="btn btn-ghost btn-ghost-dark" type="button">Toggle dark mode</button>
+                    </div>
+                </div>
+                <div class="demo-card">
+                    <p class="demo-label">Your next trip could be</p>
+                    <p id="demoText" class="demo-number">Press the button</p>
+                    <p class="demo-hint">Every click runs one JavaScript function — no page refresh.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== BOOKING FORM ===== -->
+        <section id="book" class="section">
+            <div class="wrap form-grid">
+                <div>
+                    <h2>Plan your trip</h2>
+                    <p class="section-sub">
+                        Tell us the shape of the trip you want — we'll email a draft itinerary within 48 hours.
+                    </p>
+                    <ul class="tick-list">
+                        <li>No payment required to get a draft itinerary</li>
+                        <li>Solo, duo, or group trips — any size</li>
+                        <li>Free changes until you're happy with the plan</li>
+                    </ul>
+                </div>
+
+                <form id="bookForm" class="join-form">
+                    <div class="form-row">
+                        <label for="fullName">Full name</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Aditi Sharma" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@email.com" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="destination">Dream destination</label>
+                        <select id="destination" name="destination">
+                            <option value="kyoto">Kyoto, Japan</option>
+                            <option value="lisbon">Lisbon, Portugal</option>
+                            <option value="cusco">Cusco, Peru</option>
+                            <option value="marrakech">Marrakech, Morocco</option>
+                            <option value="reykjavik">Reykjavik, Iceland</option>
+                            <option value="surprise">Surprise me</option>
+                        </select>
+                    </div>
+
+                    <fieldset class="form-row">
+                        <legend>Trip pace</legend>
+                        <label class="inline-choice"><input type="radio" name="pace" value="relaxed" checked> Relaxed</label>
+                        <label class="inline-choice"><input type="radio" name="pace" value="balanced"> Balanced</label>
+                        <label class="inline-choice"><input type="radio" name="pace" value="packed"> Packed</label>
+                    </fieldset>
+
+                    <fieldset class="form-row">
+                        <legend>Interested in</legend>
+                        <label class="inline-choice"><input type="checkbox" name="interest" value="food"> Food</label>
+                        <label class="inline-choice"><input type="checkbox" name="interest" value="nature"> Nature</label>
+                        <label class="inline-choice"><input type="checkbox" name="interest" value="culture"> Culture</label>
+                    </fieldset>
+
+                    <div class="form-row">
+                        <label for="days">Trip length (days): <span id="daysValue">7</span></label>
+                        <input type="range" id="days" name="days" min="2" max="21" value="7">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="message">Anything we should know?</label>
+                        <textarea id="message" name="message" rows="3" placeholder="Dietary needs, mobility, must-see spots..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Request itinerary</button>
+                    <p id="formSuccess" class="form-success" hidden>✅ Thanks! Check your email for the draft itinerary.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div>
+                <p class="logo logo-footer">Wander<span>ly</span></p>
+                <p class="footer-note">Trip planning for people who'd rather be somewhere else right now.</p>
+            </div>
+            <div>
+                <p class="footer-heading">Contact</p>
+                <p>hello@wanderly.trip</p>
+                <p>Remote-first, everywhere</p>
+            </div>
+            <div>
+                <p class="footer-heading">Follow</p>
+                <p><a href="#top">Instagram</a> · <a href="#top">Pinterest</a> · <a href="#top">YouTube</a></p>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; <span id="year"></span> Wanderly. Made with HTML, CSS &amp; JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
