@@ -69,7 +69,7 @@ const surpriseDestinations = [
     { name: 'Kyoto, Japan', tip: 'Go in early spring for the cherry blossoms.' },
     { name: 'Lisbon, Portugal', tip: 'Ride Tram 28 at sunrise, before the crowds.' },
     { name: 'Cusco, Peru', tip: 'Spend 2 days acclimatizing before Machu Picchu.' },
-    { name: 'Marrakech, Morocco', tip: 'Stay in a riad near the Jemaa el-Fnaa square.' },
+    { name: 'Marrakech, Morocco', tip: 'Stay in  riad near the Jemaa el-Fnaa square.' },
     { name: 'Reykjavik, Iceland', tip: 'Chase the northern lights outside the city.' },
     { name: 'Hoi An, Vietnam', tip: 'Get a custom outfit tailored in a single day.' },
     { name: 'Cape Town, South Africa', tip: 'Take the cable car up Table Mountain at dawn.' },
